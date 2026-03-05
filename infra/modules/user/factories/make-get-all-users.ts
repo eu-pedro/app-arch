@@ -1,4 +1,4 @@
-import { UserGatewayHttp } from "./user-gateway-http";
+import { UserGatewayHttp } from "../user-gateway-http";
 import { GetAllUsersUseCase } from "@/business/application/user/get-all-users.use-case";
 
 export function makeGetAllUsersUseCase() {

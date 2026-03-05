@@ -1,4 +1,4 @@
-import { makeGetAllUsersUseCase } from "@/infra/modules/user/make-get-all-users";
+import { makeGetAllUsersUseCase } from "@/infra/modules/user/factories/make-get-all-users";
 
 export async function ListUsersItems() {
   const useCase = makeGetAllUsersUseCase();
